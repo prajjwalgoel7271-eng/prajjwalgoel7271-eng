@@ -26,6 +26,12 @@ I lean slightly more toward software because Ctrl+Z actually works there. Hardwa
 - **Pixelogy** — Bite-sized science & tech explainers rendered live in 1-bit monochrome on a 0.96" SSD1306 OLED.
 - **18-LED Perfboard Heart** — Hand-soldered red LED heart on a coin cell. Built it with nobody to give it to—mostly exists as a permanent reminder to stop buying 5×7 cm perfboards.
 
+## Education & Experience
+
+- **School:** Class 10 (CBSE) at **DLF Public School**
+- **Leadership:** Serving as the **Science Captain** (2026–27)
+- **Competitions:** A lot of them — honestly never kept an exact count, though if I actually sit down and count, it's **22+ competitions** and counting.
+
 ## What you'll need to survive my repos
 
 - **Code & Stack:** Python, JavaScript, C++ (Arduino), MicroPython, Flask, Node.js, Firebase, MongoDB, GitHub, Render, Vercel — and a browser with 47 open tabs.
